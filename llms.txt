@@ -24,6 +24,9 @@
 - VND Home: thiết kế, thi công nội thất, website https://vndhome.622.vn/
 - Kiến Trúc VND: thiết kế, thi công xây dựng
 
+## Toàn văn
+- [llms-full.txt](https://vndc.622.vn/llms-full.txt): toàn bộ nội dung website dạng văn bản
+
 ## English
 VND Capital Company Limited (VNDC), enterprise code 0202358493, is a Vietnamese investment and investment management company that also runs custom software development and other businesses. Chairman: Vũ Ngọc Dầu. Email: vndc@622.vn. English site: https://vndc.622.vn/en/
 - [Investment & Investment Management](https://vndc.622.vn/en/investment-management/): Equity stakes, startup investment and management of the company’s own investment portfolio.

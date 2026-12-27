@@ -185,4 +185,12 @@ footer{background:var(--n9);color:#9fb3cb;font-size:14px}
 .faq details{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:0 20px}
 .faq summary{cursor:pointer;font-weight:600;padding:16px 0;color:var(--n8)}
 .faq p{color:var(--mute);padding:0 0 16px;line-height:1.7}
+.art{max-width:820px;display:grid;gap:14px;font-size:17px;line-height:1.75;color:#28384d}
+.art h2{font-size:24px;margin-top:22px;color:var(--n8)}
+.art ul,.art ol{padding-left:22px;display:grid;gap:8px}
+.art a{color:var(--n6);font-weight:600}
+.glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:24px}
+.glist a{display:block;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:18px 20px;text-decoration:none;color:var(--n8);font-weight:600;line-height:1.5}
+.glist a:hover,.glist a:focus-visible{border-color:var(--n6);color:var(--n6)}
+.glist small{display:block;margin-top:6px;color:var(--mute);font-weight:500;font-size:14px}
 .hero h1 .tag{display:flex;width:fit-content;font-family:"Be Vietnam Pro",sans-serif;font-weight:500;font-size:15px;line-height:1.4}
