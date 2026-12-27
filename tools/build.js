@@ -2,8 +2,8 @@
 const fs=require('fs'),path=require('path');
 const {ico,scene,S}=require('./data.js');
 const {buildEn,enUrl}=require('./en.js');
-// SEO_NEW=1: bật phần nhìn thấy mới (hỏi đáp bổ sung, bài hướng dẫn) — chỉ bật khi anh đã duyệt ảnh mẫu
-const NEW=process.env.SEO_NEW==='1';
+// Phần hỏi đáp bổ sung và bài hướng dẫn: anh đã duyệt ảnh mẫu 27/12/2026 (SEO_NEW=0 để tắt)
+const NEW=process.env.SEO_NEW!=='0';
 if(NEW)require('./extra.js')(S);
 const {G:G0,CF:CF0}=require('./guides.js');const G=NEW?G0:[],CF=NEW?CF0:[];
 const gUrl=g=>`/huong-dan/${g.slug}/`;

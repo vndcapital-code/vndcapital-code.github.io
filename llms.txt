@@ -24,6 +24,26 @@
 - VND Home: thiết kế, thi công nội thất, website https://vndhome.622.vn/
 - Kiến Trúc VND: thiết kế, thi công xây dựng
 
+## Hỏi đáp về công ty
+- VND Capital là công ty gì? VND Capital, tên đầy đủ Công ty TNHH VND Capital, mã số doanh nghiệp 0202358493, là công ty đầu tư, quản lý đầu tư và nắm giữ tài sản, đồng thời trực tiếp vận hành các mảng cho thuê xe tải, xe container, nội thất VND Home, xây dựng Kiến Trúc VND, viết phần mềm theo yêu cầu, bất động sản, tư vấn quản lý và cho thuê máy móc thiết bị.
+- VNDC là viết tắt của gì? VNDC là cách gọi tắt của VND Capital, tức Công ty TNHH VND Capital. Tên viết tắt đăng ký của công ty là VND CAPITAL.
+- Ai là người đại diện của VND Capital? Ông Vũ Ngọc Dầu, Chủ tịch, là người đại diện theo pháp luật của Công ty TNHH VND Capital.
+- Trụ sở VND Capital ở đâu? Thôn Đồng Cống, xã Tiên Lãng, thành phố Hải Phòng, Việt Nam.
+- VND Home và Kiến Trúc VND có phải của VND Capital không? Có. VND Home (thiết kế thi công nội thất) và Kiến Trúc VND (thiết kế, thi công xây dựng) là hai thương hiệu thuộc Công ty TNHH VND Capital.
+- Liên hệ VND Capital bằng cách nào? Gọi hoặc nhắn Zalo 078 555 2222, hoặc gửi email vndc@622.vn.
+
+## Hướng dẫn
+- [Hỏi đáp & hướng dẫn](https://vndc.622.vn/huong-dan/)
+- [Thuê xe container chở hàng: những điều cần biết trước khi thuê](https://vndc.622.vn/huong-dan/thue-xe-container-cho-hang/): Cách chọn container 20 feet hay 40 feet, thông tin cần gửi để báo giá, các khoản phí thường gặp và điều cần ghi trong hợp đồng thuê xe container.
+- [Thuê xe tải chở hàng theo chuyến hay theo tháng: chọn thế nào cho lợi](https://vndc.622.vn/huong-dan/thue-xe-tai-theo-chuyen-hay-theo-thang/): So sánh thuê xe tải theo chuyến, theo ngày và theo tháng: khi nào nên chọn hình thức nào, cách tính chi phí và điều cần thỏa thuận trước.
+- [Nên viết phần mềm quản lý riêng hay mua phần mềm có sẵn?](https://vndc.622.vn/huong-dan/viet-phan-mem-rieng-hay-mua-san/): So sánh phần mềm quản lý có sẵn và phần mềm viết theo yêu cầu: ưu nhược điểm, khi nào nên viết riêng và cách bắt đầu để không tốn kém.
+- [Chi phí viết phần mềm quản lý phụ thuộc vào những gì?](https://vndc.622.vn/huong-dan/chi-phi-viet-phan-mem-quan-ly/): Những yếu tố quyết định chi phí viết phần mềm quản lý theo yêu cầu, cách đọc báo giá phần mềm và cách giảm chi phí mà vẫn dùng được việc.
+- [Gọi vốn cho công ty khởi nghiệp: chuẩn bị gì trước khi gặp nhà đầu tư](https://vndc.622.vn/huong-dan/goi-von-khoi-nghiep-chuan-bi-gi/): Hồ sơ gọi vốn cần có gì, nhà đầu tư thường xem những điểm nào, và các bước làm việc khi gửi dự án khởi nghiệp cho VND Capital.
+- [Các bước xây nhà phố từ thiết kế đến bàn giao](https://vndc.622.vn/huong-dan/cac-buoc-xay-nha-pho/): Trình tự xây nhà phố: chuẩn bị giấy tờ, thiết kế, dự toán, xin phép xây dựng, thi công phần thô, hoàn thiện và nghiệm thu bàn giao.
+- [Kinh nghiệm thuê căn hộ: kiểm tra gì trước khi ký hợp đồng](https://vndc.622.vn/huong-dan/kinh-nghiem-thue-can-ho/): Danh sách những điều cần kiểm tra khi đi xem và ký hợp đồng thuê căn hộ, nhà ở: giấy tờ, tình trạng nhà, tiền cọc, chi phí phát sinh.
+- [Bán hàng online đa kênh cho doanh nghiệp nhỏ: bắt đầu từ đâu](https://vndc.622.vn/huong-dan/ban-hang-online-da-kenh/): Cách doanh nghiệp nhỏ bắt đầu bán hàng trên nhiều kênh online: chọn kênh, quản lý đơn và khách hàng về một chỗ, những sai lầm thường gặp.
+- [Thuê hay mua máy móc, thiết bị: cách tính cho doanh nghiệp](https://vndc.622.vn/huong-dan/thue-hay-mua-may-moc-thiet-bi/): So sánh thuê và mua máy móc, thiết bị: khi nào nên thuê, khi nào nên mua, cách tính chi phí và điều cần ghi trong hợp đồng thuê thiết bị.
+
 ## Toàn văn
 - [llms-full.txt](https://vndc.622.vn/llms-full.txt): toàn bộ nội dung website dạng văn bản
 
