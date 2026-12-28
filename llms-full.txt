@@ -629,3 +629,361 @@ Hỏi: Thiết bị hỏng trong thời gian thuê thì ai chịu?
 Đáp: Tùy nguyên nhân và điều khoản hợp đồng, vì vậy hợp đồng cần ghi rõ trách nhiệm hai bên.
 
 
+# English
+
+## Q&A about VND Capital
+Q: What kind of company is VND Capital?
+A: VND Capital, full name VND Capital Company Limited (Công ty TNHH VND Capital), enterprise code 0202358493, is a Vietnamese investment, investment management and asset holding company that also runs truck and container rental, VND Home interior design, Kiến Trúc VND architecture and construction, custom software development, real estate, management consulting and machinery rental.
+
+Q: What does VNDC stand for?
+A: VNDC is a short name for VND Capital, that is, VND Capital Company Limited. The company’s registered short name is VND CAPITAL.
+
+Q: Who represents VND Capital?
+A: Mr. Vũ Ngọc Dầu, Chairman, is the legal representative of VND Capital Company Limited.
+
+Q: Where is VND Capital located?
+A: Đồng Cống hamlet, Tiên Lãng commune, Hai Phong, Vietnam.
+
+Q: Are VND Home and Kiến Trúc VND part of VND Capital?
+A: Yes. VND Home (interior design and fit-out) and Kiến Trúc VND (architecture and construction) are brands of VND Capital Company Limited.
+
+Q: How do I contact VND Capital?
+A: Call or message on Zalo +84 78 555 2222, or email vndc@622.vn.
+
+## Hiring a container truck: what to know before you book
+URL: https://vndc.622.vn/en/guides/container-truck-rental-guide/
+
+Container trucks are quicker to book and fairly priced when you have a few details ready. This guide sums up what shippers should know before calling.
+
+### 20 ft or 40 ft container?
+
+A 20 ft container suits heavy cargo of moderate volume, such as steel, bricks, stone or machinery. A 40 ft container suits bulky, lighter cargo that takes up space, such as furniture, garments or electronics. A 40 ft high cube (40HC) gives extra height for light cargo.
+
+If you are unsure, send the weight and dimensions of your packages and the transport company will recommend the container type and number of trips.
+
+### What to send for a quote
+
+- Cargo type and weight, or the container type
+- Pickup and delivery points (port, warehouse, industrial zone)
+- Date and time needed, and whether the truck must wait while you load
+- Export, import or domestic
+- A one-off trip or a regular weekly schedule
+
+### Charges commonly included in the price
+
+Container truck pricing is usually per route or per day. Other charges may apply: container lift-on/lift-off at the port, road tolls, waiting time beyond the free period, and order change or storage fees for port cargo. Ask which charges are included to avoid surprises.
+
+### What the rental contract should state
+
+- Vehicle type, plate number and trailer type
+- Rental period or number of trips, and routes
+- Price, additional charges and payment terms
+- Liability for damaged or delayed cargo
+- Free waiting time and the charge for waiting beyond it
+
+### Container truck hire in Hai Phong
+
+VND Capital rents out container tractors with 20 ft and 40 ft trailers and carries road freight in and out of the Hai Phong port area and to other provinces. Call or message on Zalo +84 78 555 2222 for a quote by route.
+
+FAQ:
+Q: How many tonnes can a 20 ft container carry?
+A: It depends on the container and on the legal load limit for the vehicle on the route. Give the real cargo weight so the transport company can assign a truck within the permitted load.
+
+Q: Is per-trip or monthly container truck hire cheaper?
+A: Irregular loads suit per-trip hire. Several trips every week are usually cheaper on a monthly rental.
+
+Q: Is the port lift-on/lift-off fee included in the truck price?
+A: Usually not. It is charged at the port or depot, so ask when you receive the quote.
+
+## Truck rental per trip or per month: which works out cheaper
+URL: https://vndc.622.vn/en/guides/truck-rental-per-trip-or-monthly/
+
+For the same amount of cargo, choosing the right type of truck rental can cut monthly transport costs noticeably. Here is a simple way to decide.
+
+### Per-trip rental
+
+Best when loads are irregular, a few trips a month or ad hoc. You only pay for trips actually run, with no truck sitting idle.
+
+### Daily rental
+
+Best when one day involves many pickup and drop-off points, a warehouse move, or unpredictable loading times. Priced by the day, usually with a limit on kilometres or hours.
+
+### Monthly rental
+
+Best when loads are regular every week. The truck is dedicated to your business, the effective price per trip is usually lower than one-off hire, and you control the delivery schedule.
+
+### A quick calculation
+
+1. Count the average trips per month over the last three months
+2. Multiply by the per-trip price
+3. Compare with the monthly price for the same vehicle
+4. If the monthly price is lower and volumes are steady, monthly rental pays off
+
+### What to agree in advance
+
+- Vehicle type, payload and body size
+- Who pays for fuel, tolls and the driver
+- The routes the vehicle may run
+- What happens if the vehicle breaks down en route
+
+VND Capital rents trucks by trip, by day and by month. Call or message on Zalo +84 78 555 2222 to find the option that fits your volumes.
+
+FAQ:
+Q: Does a monthly truck rental include a driver?
+A: It depends on the agreement. You can rent the truck with a driver or the truck alone, and this should be written into the contract.
+
+Q: Do I need a contract to rent a truck?
+A: It is best to have one even for a single trip, to make the price, cargo liability and payment clear.
+
+## Custom management software or off-the-shelf: which should you choose?
+URL: https://vndc.622.vn/en/guides/custom-vs-off-the-shelf-software/
+
+Off-the-shelf software is ready today; custom software fits exactly how your business works. Which to choose depends on how different your workflow is from everyone else’s.
+
+### When off-the-shelf software fits
+
+- Common workflows such as sales, accounting or timekeeping
+- You need it working within days
+- You are willing to change how you work to fit the software
+
+### When to build custom software
+
+- Specialised workflows that packaged software cannot handle, such as managing a fleet, trips and costs per vehicle
+- You use several disconnected tools and re-enter data by hand
+- You want to stop staff entering wrong or contradictory data at the screen
+- You want to own your data and grow the system over time
+
+### Pros and cons
+
+Off-the-shelf software is cheap at first, but subscription fees add up year after year and it is hard to adapt. Custom software takes more work up front, but fits your process, contains only the features you use, and you decide what changes.
+
+### A low-risk way to start
+
+1. Write down the work you currently do by hand or in spreadsheets
+2. Pick the most time-consuming task to automate first
+3. Review a prototype and test it with real data
+4. Add more modules once the first one runs well
+
+VND Capital builds and uses its own transport management, task tracking and expense software every day across its businesses, so it understands what operators need. See our custom software service or call +84 78 555 2222.
+
+FAQ:
+Q: Can custom software run on phones?
+A: Yes. It can run on computers and phones, through a web browser or an app.
+
+Q: Can we start from the Google Sheets we already use?
+A: Yes. Data in Google Sheets or Excel can move into the new software, or feed automated reports.
+
+## What drives the cost of custom management software?
+URL: https://vndc.622.vn/en/guides/custom-software-cost-factors/
+
+There is no single price for software. Cost depends on the number of features, their complexity and where the software runs. Knowing these factors makes quotes easier to compare.
+
+### What decides the cost
+
+- Number of screens and features: every list, form and report is a piece of work
+- Data validation rules: the more conditions, the more building and testing
+- User roles and permissions: manager, accountant, driver, staff
+- Integration with other systems: Google Sheets, Zalo, banks, e-invoices
+- Web, mobile or both
+- Hosting, domain and yearly maintenance
+
+### How to read a software quote
+
+A good quote lists each feature, the build time, how many rounds of changes are included, hosting costs and maintenance after handover. Ask who owns the source code and the data.
+
+### How to keep costs down
+
+1. Build the most important part first and the rest later
+2. Reuse existing tools such as Google Sheets as the first data store
+3. Review the prototype carefully before the real build to avoid repeated changes
+
+VND Capital quotes feature by feature after hearing your needs and building a prototype. Call or message on Zalo +84 78 555 2222 for advice.
+
+FAQ:
+Q: How long does custom management software take to build?
+A: It depends on the features. A small tool doing one main job can be quick; larger systems are best built and delivered module by module.
+
+Q: What costs come after handover?
+A: Usually hosting, domain, maintenance and changes when your processes change.
+
+## Raising money for a startup: what to prepare before meeting investors
+URL: https://vndc.622.vn/en/guides/startup-fundraising-checklist/
+
+Investors receive a lot of projects. A short pack with real numbers and a clear plan gets your project a closer look.
+
+### What your pitch pack should include
+
+- A short overview: the problem, the solution and who the customers are
+- Real numbers: revenue, customers, growth rate
+- The founding team and each person’s role
+- How much you are raising, what it is for and over what period
+- The current ownership structure
+
+### What investors look at
+
+- Is the market big enough and does it need the product
+- Can the team deliver what it promises
+- Is the business model clear
+- Are the numbers real and verifiable
+
+### Common mistakes
+
+- A long pack with too few numbers
+- A valuation far above current results
+- No clear plan for how the money will be used
+
+### Sending your project to VND Capital
+
+VND Capital invests in businesses and startups in the sectors its team already runs, such as transport, interiors, construction, software and real estate, and works alongside them after investing. Send your project to vndc@622.vn or message on Zalo +84 78 555 2222.
+
+FAQ:
+Q: Does VND Capital invest in startups?
+A: Yes. Startup investment is part of VND Capital’s investment and investment management activity.
+
+Q: How soon will I hear back?
+A: VND Capital reviews each pack and gets in touch when the project fits the sectors it focuses on.
+
+## Building a townhouse in Vietnam: the steps from design to handover
+URL: https://vndc.622.vn/en/guides/townhouse-construction-steps/
+
+Building goes smoothly when the owner knows the order of work and the decisions needed at each step.
+
+### 1. Paperwork and budget
+
+Check the land use right certificate and local zoning, and set the total amount you can spend, keeping a contingency.
+
+### 2. Architectural design
+
+The designer surveys the site, listens to how you will use the house and proposes floor plans and elevations. Once agreed, you receive architectural, structural and MEP drawings.
+
+### 3. Cost estimate
+
+From the drawings, an estimate of materials and labour shows the total cost and helps choose materials that fit the budget.
+
+### 4. Building permit
+
+Private houses usually need a building permit before work starts, except in some cases exempted under the Construction Law. The application includes the request form, land documents and the design drawings.
+
+### 5. Structural works
+
+Foundations, frame, floors, walls and roof. Owners should inspect each stage, especially foundations and rebar before concrete is poured.
+
+### 6. Finishing and interiors
+
+Plastering, painting, tiling, electrical and plumbing, doors and sanitary fittings, then the interior fit-out.
+
+### 7. Inspection and handover
+
+Check the whole building, receive as-built drawings and agree the warranty period.
+
+Kiến Trúc VND designs, estimates and builds townhouses, villas and factories; VND Home takes on the interiors. Call or message on Zalo +84 78 555 2222.
+
+FAQ:
+Q: Is a building permit required for a townhouse?
+A: Most private houses in urban areas need a permit; some cases are exempt under the Construction Law. Check with your designer before starting work.
+
+Q: Should the cost estimate come before or after the design?
+A: After the design is agreed, because the estimate is based on the drawings and chosen materials.
+
+## Renting an apartment: what to check before signing the lease
+URL: https://vndc.622.vn/en/guides/apartment-rental-checklist/
+
+A careful check before signing saves tenants from disputes over the deposit and costs later on.
+
+### When viewing
+
+- Ask who owns the property and whether the person renting it out has the right to do so
+- Check electricity, water, air conditioning, locks and bathroom fittings
+- Photograph the condition of the property and furniture before moving in
+- Ask about management fees, parking and utility rates
+
+### What the lease should state
+
+- Rent, payment schedule and payment method
+- Deposit and the conditions for its return
+- Term, renewal and early termination conditions
+- Inventory of furniture handed over and its condition
+- Whether subletting is allowed
+
+### When moving out
+
+Compare against the handover record from move-in, settle all utility bills, then receive the deposit back as the lease states.
+
+VND Capital leases houses, apartments and premises with clear contracts. Call or message on Zalo +84 78 555 2222 to ask what is available.
+
+FAQ:
+Q: How much is a typical rental deposit?
+A: It is agreed between the parties, often one to a few months’ rent, and must be written into the lease.
+
+Q: Can a tenant sublet?
+A: Only if the lease allows it or the landlord agrees.
+
+## Multichannel online selling for small businesses: where to start
+URL: https://vndc.622.vn/en/guides/multichannel-online-selling/
+
+Selling on several channels reaches more customers, but it only works when orders and customers are managed in one place.
+
+### Which channel first?
+
+- Your own website: your official home online, found through Google
+- Marketplaces: buyers already there, competition on price
+- Social media and messaging: good for advice and closing sales in conversation
+
+Small businesses should start with one or two channels done well, then add more.
+
+### Manage everything in one place
+
+Orders, messages and customer details from every channel should flow into one sheet or system, so no order is missed and you can see which channel sells.
+
+### Common mistakes
+
+- Opening too many channels at once, then abandoning them
+- Different prices and stock levels on each channel
+- Not measuring which channel brings orders
+
+VND Capital advises on multi-platform online sales and can build software that brings orders and customers into one place. Call or message on Zalo +84 78 555 2222.
+
+FAQ:
+Q: Does a small business need its own website?
+A: It should have one, because the website is where customers and Google find official information, independent of any single platform.
+
+Q: How do I manage orders from several channels?
+A: Bring all orders into one spreadsheet or management system and keep stock in one place.
+
+## Renting or buying machinery and equipment: how to decide
+URL: https://vndc.622.vn/en/guides/rent-or-buy-equipment/
+
+Rent or buy is a cash flow question. The answer depends on how long and how often you will use the equipment.
+
+### Rent when
+
+- You only need it for a short time, a season or one project
+- You do not want a large upfront spend
+- You have no storage space or maintenance staff
+- You want to try before deciding to buy
+
+### Buy when
+
+- You use it continuously, every day, for years
+- Expected total rent exceeds the purchase price plus maintenance
+
+### A quick calculation
+
+Multiply the monthly rent by the number of months you expect to use it, and compare with the purchase price plus maintenance minus resale value. The lower figure is the better choice.
+
+### What an equipment rental contract should state
+
+- Name, quantity and condition of the equipment at delivery
+- Rental period, price and deposit
+- Liability for damage or loss
+- Delivery and return arrangements
+
+VND Capital rents out machinery and equipment by day or by month. Call or message on Zalo +84 78 555 2222 for a quote.
+
+FAQ:
+Q: Can equipment rent be counted as a business expense?
+A: Rent backed by a contract and valid invoices is usually recorded as an expense; check against current tax rules.
+
+Q: Who pays if equipment breaks during the rental?
+A: It depends on the cause and the contract terms, so the contract should spell out each party’s responsibility.
+

@@ -4,8 +4,8 @@ const {ico,scene,S}=require('./data.js');
 const {buildEn,enUrl}=require('./en.js');
 // Phần hỏi đáp bổ sung và bài hướng dẫn: anh đã duyệt ảnh mẫu 27/12/2026 (SEO_NEW=0 để tắt)
 const NEW=process.env.SEO_NEW!=='0';
-// EN_NEW=1: bản tiếng Anh của hỏi đáp và bài hướng dẫn — chỉ bật khi anh đã xem ảnh mẫu
-const NEWEN=NEW&&process.env.EN_NEW==='1';
+// Bản tiếng Anh hỏi đáp và bài hướng dẫn: anh đã duyệt ảnh mẫu 28/12/2026 (EN_NEW=0 để tắt)
+const NEWEN=NEW&&process.env.EN_NEW!=='0';
 const geUrl=g=>`/en/guides/${require('./en-extra.js').EG[g.slug].slug}/`;
 if(NEW)require('./extra.js')(S);
 const {G:G0,CF:CF0}=require('./guides.js');const G=NEW?G0:[],CF=NEW?CF0:[];
