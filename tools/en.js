@@ -48,9 +48,12 @@ const E={
 };
 const enUrl=id=>`/en/${E[id].slug}/`;
 function buildEn(h){
- const {head,ico,scene,S,C,BASE,TODAY,org,arcs,phone,mailI,check,viUrl,esc}=h;
+ const {head,ico,scene,S,C,BASE,TODAY,org,arcs,phone,mailI,check,viUrl,esc,G=[],NEWEN=false}=h;
  const short=t=>t.split(' \u00b7 ')[0];
- const X=S.map(x=>Object.assign({id:x.id,ic:x.ic},E[x.id]));
+ const {EX,EG,ECF}=require('./en-extra.js');
+ const X=S.map(x=>{const o=Object.assign({id:x.id,ic:x.ic},E[x.id]);if(NEWEN&&EX[x.id]){if(!o.m)o.m=EX[x.id].m;if(!o.f)o.f=EX[x.id].f;}return o;});
+ const GE=NEWEN?G.map(g=>Object.assign({vi:`/huong-dan/${g.slug}/`,rel:g.rel},EG[g.slug])):[];
+ const geUrl=g=>`/en/guides/${g.slug}/`;
  const langLink=vi=>`<a class="lang" href="${vi}" hreflang="vi" lang="vi" title="Tiếng Việt">VI</a>`;
  const links=[['/en/#services','Services'],['/en/#about','About'],['/en/#legal','Company'],['/en/#contact','Contact']];
  const header=vi=>`<header>
@@ -66,9 +69,9 @@ function buildEn(h){
  const footer=`<footer>
   <div class="wrap fgrid">
     <div><picture><source srcset="/img/logo-day-du-trang.avif" type="image/avif"><img src="/img/logo-day-du-trang.webp" alt="VND Capital" width="480" height="169" loading="lazy" decoding="async"></picture><p>VND Capital Company Limited<br>Enterprise code ${C.tax}</p></div>
-    <div><h4>Services</h4><ul>${X.map(x=>`<li><a href="${enUrl(x.id)}">${short(x.t)}</a></li>`).join('')}</ul></div>
-    <div><h4>Company</h4><ul><li><a href="/en/#about">About</a></li><li><a href="/en/#legal">Company information</a></li><li><a href="/en/#contact">Contact</a></li><li><a href="https://vndhome.622.vn/">VND Home</a></li><li><a href="/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:${C.telI}">+84 78 555 2222</a></li><li><a href="mailto:${C.mail}">${C.mail}</a></li><li><a class="map" href="${C.map}" rel="noopener">View map</a></li></ul></div>
+    <div><p class="fh">Services</p><ul>${X.map(x=>`<li><a href="${enUrl(x.id)}">${short(x.t)}</a></li>`).join('')}</ul></div>
+    <div><p class="fh">Company</p><ul><li><a href="/en/#about">About</a></li><li><a href="/en/#legal">Company information</a></li><li><a href="/en/#contact">Contact</a></li>${NEWEN?'<li><a href="/en/guides/">Q&amp;A &amp; guides</a></li>':''}<li><a href="https://vndhome.622.vn/">VND Home</a></li><li><a href="/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></div>
+    <div><p class="fh">Contact</p><ul><li><a href="tel:${C.telI}">+84 78 555 2222</a></li><li><a href="mailto:${C.mail}">${C.mail}</a></li><li><a class="map" href="${C.map}" rel="noopener">View map</a></li></ul></div>
   </div>
   <div class="wrap fbot"><span>© ${TODAY.slice(0,4)} VND Capital Company Limited. All rights reserved.</span><span>vndc.622.vn</span></div>
 </footer>
@@ -198,6 +201,14 @@ function buildEn(h){
       <div class="faq">${x.f.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div>
     </div>
   </section>`:''}
+${GE.some(g=>g.rel===x.id)?`
+  <section class="sec">
+    <div class="wrap">
+      <p class="over">Guides</p>
+      <h2>Related articles</h2>
+      <div class="glist">${GE.filter(g=>g.rel===x.id).map(g=>`<a href="${geUrl(g)}">${g.t}</a>`).join('')}</div>
+    </div>
+  </section>`:''}
   <section class="sec">
     <div class="wrap">
       <div class="cband"><div><h3>Want to talk about this service?</h3><p>Call or message us on Zalo for a direct conversation.</p></div><div class="cta"><a class="btn b-w" href="tel:${C.telI}">Call +84 78 555 2222</a><a class="btn b-wo" href="${C.zalo}" rel="noopener">Message on Zalo</a></div></div>
@@ -208,6 +219,88 @@ function buildEn(h){
 </main>
 `+footer;
  }
- return {files,urls:X.map(x=>({vi:viUrl(x.id),en:enUrl(x.id)})),llms:X.map(x=>`- [${x.t}](${BASE}${enUrl(x.id)}): ${x.s}`).join('\n')};
+
+ // ---------- guides (EN)
+ const faqLd=f=>({'@type':'FAQPage',mainEntity:f.map(q=>({'@type':'Question',name:q[0],acceptedAnswer:{'@type':'Answer',text:q[1]}}))});
+ const faqHtml=f=>`<div class="faq">${f.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div>`;
+ const body=b=>b.map(([k,v])=>k==='h'?`<h2>${v}</h2>`:k==='p'?`<p>${v}</p>`:`<${k}>${v.map(i=>`<li>${i}</li>`).join('')}</${k}>`).join('\n        ');
+ const hubCrumb={'@type':'ListItem',position:2,name:'Q&A & guides',item:BASE+'/en/guides/'};
+ const PUB='2026-12-28';
+ for(const g of GE){
+  const r=X.find(s=>s.id===g.rel);
+  const ld=[orgEn,{'@type':'Article','@id':BASE+geUrl(g)+'#article',headline:g.t,description:g.d,inLanguage:'en',datePublished:PUB,dateModified:PUB,author:{'@id':BASE+'/en/#org'},publisher:{'@id':BASE+'/en/#org'},mainEntityOfPage:BASE+geUrl(g),image:BASE+'/img/og-vnd-capital.png',about:{'@id':BASE+enUrl(r.id)+'#service'}},
+   faqLd(g.f),{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:BASE+'/en/'},hubCrumb,{'@type':'ListItem',position:3,name:g.t,item:BASE+geUrl(g)}]}];
+  const more=GE.filter(o=>o!==g&&o.rel===g.rel).concat(GE.filter(o=>o!==g&&o.rel!==g.rel)).slice(0,4);
+  files['en/guides/'+g.slug+'/index.html']=head({lang:'en',title:g.tt,desc:g.d,canon:geUrl(g),alt:{vi:g.vi,en:geUrl(g)},ld})+header(g.vi)+`<main>
+  <section class="dhero">
+    ${arcs(500)}
+    <div class="wrap">
+      <div>
+        <nav class="crumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span><a href="/en/guides/">Q&amp;A &amp; guides</a><span>/</span><span>${short(r.t)}</span></nav>
+        <h1>${g.t}</h1>
+        <p class="lead">${g.lead}</p>
+        <div class="cta"><a class="btn b-w" href="tel:${C.telI}">Call +84 78 555 2222</a><a class="btn b-wo" href="${C.zalo}" rel="noopener">Message on Zalo</a></div>
+      </div>
+      <div class="dpic">${scene(r.id)}</div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <article class="art">
+        ${body(g.b)}
+        <p>See the service: <a href="${enUrl(r.id)}">${r.t}</a></p>
+      </article>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <p class="over">FAQ</p>
+      <h2>Frequently asked questions</h2>
+      ${faqHtml(g.f)}
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <div class="cband"><div><h3>Need direct advice?</h3><p>Call or message us on Zalo for a quick answer.</p></div><div class="cta"><a class="btn b-w" href="tel:${C.telI}">Call +84 78 555 2222</a><a class="btn b-wo" href="${C.zalo}" rel="noopener">Message on Zalo</a></div></div>
+      <div class="head" style="margin:56px 0 0"><h2>More articles</h2></div>
+      <div class="glist">${more.map(o=>`<a href="${geUrl(o)}">${o.t}<small>${short(X.find(s=>s.id===o.rel).t)}</small></a>`).join('')}</div>
+    </div>
+  </section>
+</main>
+`+footer;
+ }
+ if(NEWEN){
+  const ld=[orgEn,{'@type':'CollectionPage','@id':BASE+'/en/guides/#page',name:'Q&A & guides | VND Capital',inLanguage:'en',isPartOf:{'@id':BASE+'/en/#web'},about:{'@id':BASE+'/en/#org'}},
+   {'@type':'ItemList',itemListElement:GE.map((g,i)=>({'@type':'ListItem',position:i+1,name:g.t,url:BASE+geUrl(g)}))},faqLd(ECF),
+   {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:BASE+'/en/'},hubCrumb]}];
+  files['en/guides/index.html']=head({lang:'en',title:'Q&A & guides: what VND Capital is, truck hire, software, investment | VND Capital',desc:'Answers about VND Capital Company Limited (VNDC) and practical guides: container truck hire, truck rental, custom software, startup fundraising, building a house, renting, equipment rental.',canon:'/en/guides/',alt:{vi:'/huong-dan/',en:'/en/guides/'},ld})+header('/huong-dan/')+`<main>
+  <section class="dhero">
+    ${arcs(500)}
+    <div class="wrap">
+      <div>
+        <nav class="crumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span><span>Q&amp;A &amp; guides</span></nav>
+        <h1>Q&amp;A &amp; guides</h1>
+        <p class="lead">Answers to common questions about VND Capital, and practical guides for each of our businesses.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <p class="over">About the company</p>
+      <h2>Questions about VND Capital</h2>
+      ${faqHtml(ECF)}
+    </div>
+  </section>
+  <section class="sec proc">
+    <div class="wrap">
+      <p class="over">Guides</p>
+      <h2>Articles by business</h2>
+      <div class="glist">${GE.map(g=>`<a href="${geUrl(g)}">${g.t}<small>${short(X.find(s=>s.id===g.rel).t)}</small></a>`).join('')}</div>
+    </div>
+  </section>
+</main>
+`+footer;
+ }
+ return {files,ECF:NEWEN?ECF:[],GE:GE.map(g=>({vi:g.vi,en:geUrl(g),t:g.t,d:g.d,lead:g.lead,b:g.b,f:g.f,rel:g.rel})),urls:X.map(x=>({vi:viUrl(x.id),en:enUrl(x.id)})),llms:X.map(x=>`- [${x.t}](${BASE}${enUrl(x.id)}): ${x.s}`).join('\n')+(NEWEN?`\n- [Q&A & guides](${BASE}/en/guides/)\n`+GE.map(g=>`- [${g.t}](${BASE}${geUrl(g)}): ${g.d}`).join('\n')+'\n\nQ&A about the company:\n'+ECF.map(q=>`- ${q[0]} ${q[1]}`).join('\n'):'')};
 }
 module.exports={buildEn,enUrl,E};

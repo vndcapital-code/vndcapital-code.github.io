@@ -193,4 +193,5 @@ footer{background:var(--n9);color:#9fb3cb;font-size:14px}
 .glist a{display:block;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:18px 20px;text-decoration:none;color:var(--n8);font-weight:600;line-height:1.5}
 .glist a:hover,.glist a:focus-visible{border-color:var(--n6);color:var(--n6)}
 .glist small{display:block;margin-top:6px;color:var(--mute);font-weight:500;font-size:14px}
+.fgrid .fh{font-family:Montserrat,sans-serif;color:#fff;font-size:15px;margin:0 0 14px;font-weight:700}
 .hero h1 .tag{display:flex;width:fit-content;font-family:"Be Vietnam Pro",sans-serif;font-weight:500;font-size:15px;line-height:1.4}

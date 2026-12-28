@@ -628,3 +628,4 @@ Hỏi: Thuê thiết bị có được tính vào chi phí doanh nghiệp không
 Hỏi: Thiết bị hỏng trong thời gian thuê thì ai chịu?
 Đáp: Tùy nguyên nhân và điều khoản hợp đồng, vì vậy hợp đồng cần ghi rõ trách nhiệm hai bên.
 
+
