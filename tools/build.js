@@ -79,6 +79,7 @@ function head({title,desc,canon,ld,img='/img/og-vnd-capital.png',lang='vi',alt})
 <link rel="alternate" hreflang="en" href="${BASE}${alt.en}">
 <link rel="alternate" hreflang="x-default" href="${BASE}${alt.vi}">`:''}
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="msvalidate.01" content="896674DEF3113DE113008CF3EB4F1B58">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VND Capital">
 <meta property="og:locale" content="${lang==='en'?'en_US':'vi_VN'}">
